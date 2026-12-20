@@ -1,0 +1,189 @@
+[
+  {
+    "id": "laist",
+    "outlet": "LAist (KPCC)",
+    "rss_url": "https://laist.com/index.rss",
+    "city": "Los Angeles",
+    "subregion": "Los Angeles",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "scope": "countywide",
+    "access": "free"
+  },
+  {
+    "id": "lacounty",
+    "outlet": "LA County Newsroom",
+    "rss_url": "https://lacounty.gov/feed/",
+    "city": "Downtown Los Angeles",
+    "subregion": "Los Angeles",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "scope": "countywide",
+    "access": "free"
+  },
+  {
+    "id": "ucla",
+    "outlet": "UCLA Newsroom",
+    "rss_url": "https://newsroom.ucla.edu/rss.xml",
+    "city": "Westwood / Los Angeles",
+    "subregion": "Los Angeles",
+    "lat": 34.0689,
+    "lng": -118.4452,
+    "scope": "local",
+    "access": "free"
+  },
+  {
+    "id": "voiceofoc",
+    "outlet": "Voice of OC",
+    "rss_url": "https://voiceofoc.org/feed/",
+    "city": "Santa Ana",
+    "subregion": "Orange County",
+    "lat": 33.7455,
+    "lng": -117.8677,
+    "scope": "countywide",
+    "access": "free"
+  },
+  {
+    "id": "uci",
+    "outlet": "UC Irvine News",
+    "rss_url": "https://news.uci.edu/feed/",
+    "city": "Irvine",
+    "subregion": "Orange County",
+    "lat": 33.6405,
+    "lng": -117.8443,
+    "scope": "local",
+    "access": "free"
+  },
+  {
+    "id": "kpbs",
+    "outlet": "KPBS Public Media",
+    "rss_url": "https://www.kpbs.org/index.rss",
+    "city": "San Diego",
+    "subregion": "San Diego",
+    "lat": 32.7157,
+    "lng": -117.1611,
+    "scope": "countywide",
+    "access": "free"
+  },
+  {
+    "id": "sdcounty",
+    "outlet": "San Diego County News Center",
+    "rss_url": "https://www.countynewscenter.com/feed/",
+    "city": "San Diego",
+    "subregion": "San Diego",
+    "lat": 32.7157,
+    "lng": -117.1611,
+    "scope": "countywide",
+    "access": "free"
+  },
+  {
+    "id": "vosd",
+    "outlet": "Voice of San Diego",
+    "rss_url": "https://voiceofsandiego.org/feed/",
+    "city": "San Diego",
+    "subregion": "San Diego",
+    "lat": 32.7157,
+    "lng": -117.1611,
+    "scope": "countywide",
+    "access": "free"
+  },
+  {
+    "id": "kvcr",
+    "outlet": "KVCR Public Media",
+    "rss_url": "https://www.kvcrnews.org/index.rss",
+    "city": "San Bernardino",
+    "subregion": "Inland Empire",
+    "lat": 34.1083,
+    "lng": -117.2898,
+    "scope": "countywide",
+    "access": "free"
+  },
+  {
+    "id": "blackvoicenews",
+    "outlet": "Black Voice News",
+    "rss_url": "https://www.blackvoicenews.com/rss.xml",
+    "city": "Riverside",
+    "subregion": "Inland Empire",
+    "lat": 33.9806,
+    "lng": -117.3755,
+    "scope": "countywide",
+    "access": "free"
+  },
+  {
+    "id": "ucr",
+    "outlet": "UC Riverside News",
+    "rss_url": "https://news.ucr.edu/rss.xml",
+    "city": "Riverside",
+    "subregion": "Inland Empire",
+    "lat": 33.9737,
+    "lng": -117.3281,
+    "scope": "local",
+    "access": "free"
+  },
+  {
+    "id": "kclu",
+    "outlet": "KCLU Public Radio",
+    "rss_url": "https://www.kclu.org/index.rss",
+    "city": "Thousand Oaks / Ventura",
+    "subregion": "Ventura & Santa Barbara",
+    "lat": 34.1706,
+    "lng": -118.8376,
+    "scope": "countywide",
+    "access": "free"
+  },
+  {
+    "id": "noozhawk",
+    "outlet": "Noozhawk",
+    "rss_url": "https://www.noozhawk.com/feed/",
+    "city": "Santa Barbara",
+    "subregion": "Ventura & Santa Barbara",
+    "lat": 34.4208,
+    "lng": -119.6982,
+    "scope": "countywide",
+    "access": "free"
+  },
+  {
+    "id": "edhat",
+    "outlet": "Edhat Santa Barbara",
+    "rss_url": "https://www.edhat.com/feed/",
+    "city": "Santa Barbara",
+    "subregion": "Ventura & Santa Barbara",
+    "lat": 34.4208,
+    "lng": -119.6982,
+    "scope": "local",
+    "access": "free"
+  },
+  {
+    "id": "ucsb",
+    "outlet": "UC Santa Barbara Current",
+    "rss_url": "https://news.ucsb.edu/feed",
+    "city": "Goleta / Santa Barbara",
+    "subregion": "Ventura & Santa Barbara",
+    "lat": 34.414,
+    "lng": -119.8489,
+    "scope": "local",
+    "access": "free"
+  },
+  {
+    "id": "kvpr",
+    "outlet": "KVPR Valley Public Radio",
+    "rss_url": "https://www.kvpr.org/index.rss",
+    "city": "Bakersfield / Kern",
+    "subregion": "Kern County",
+    "lat": 35.3733,
+    "lng": -119.0187,
+    "scope": "countywide",
+    "access": "free"
+  },
+  {
+    "id": "tehachapi",
+    "outlet": "City of Tehachapi News",
+    "rss_url": "https://www.liveuptehachapi.com/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+    "city": "Tehachapi",
+    "subregion": "Kern County",
+    "lat": 35.1322,
+    "lng": -118.449,
+    "scope": "local",
+    "access": "free"
+  }
+]

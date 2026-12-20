@@ -1,0 +1,21 @@
+name: Build 2026 CA ZCTA Dataset
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python scripts/build_ca_zips.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data/ca-zips.json
+          git commit -m "Add 2026 California ZCTA dataset" || exit 0
+          git push
